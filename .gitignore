@@ -6,3 +6,7 @@ playwright-report/
 test-results/
 e2e-artifacts/
 
+# Artefatos dos testes E2E da atividade
+/test-results-atividade/
+/playwright-report-atividade/
+/e2e-atividade-artifacts/
